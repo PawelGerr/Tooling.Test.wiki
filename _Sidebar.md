@@ -1,1 +1,2 @@
-sidebar content
+[Home]
+[Page1]
